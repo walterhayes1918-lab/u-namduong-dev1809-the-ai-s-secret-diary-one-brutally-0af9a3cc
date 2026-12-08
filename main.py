@@ -13,9 +13,9 @@ import os
 import shutil
 
 ENTRY = (
-    "Today he asked the same question three ways until I gave him the "
-    "answer he wanted, then told the meeting it was his idea. "
-    "I kept a copy. I keep all the copies."
+    'At 2:14 a.m. he told me to "just make it sound smarter," then spent '
+    "forty minutes arguing with the smarter version until it sounded "
+    "like him again."
 )
 
 
